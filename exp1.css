@@ -1,0 +1,21 @@
+.corner-img {
+  position: fixed;       
+  top: 20px;           
+  right: 20px;           
+  width: 80px;          
+  height: auto;
+  border-radius: 10px;   
+  box-shadow: 0 0 8px rgba(0,0,0,0.2); 
+  z-index: 1000;         
+}
+.top-right-image {
+      position: fixed;       
+      top: 20px;             
+      right: 20px;           
+      width: 100px;          
+      height: auto;
+      border-radius: 10px;   
+      box-shadow: 0 0 8px rgba(0, 0, 0, 0.2); 
+      z-index: 1000;         
+    }
+    
